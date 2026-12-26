@@ -163,7 +163,7 @@ argvus-viewer [PATH]... [-f|--fullscreen] [-s|--slideshow] [-p|--page NUMBER]
 
 ## Aplikasi bawaan
 
-ARGVUS Viewer bukan aplikasi bawaan setelah pemasangan. Untuk menggunakannya, buka ARGVUS Control Center, pilih **Preferensi > Aplikasi Bawaan**, lalu pilih **ARGVUS Viewer** untuk **Penampil Gambar** dan **Penampil PDF**. Aplikasi ini tercantum di sana jika sudah terpasang.
+Di desktop ARGVUS, ARGVUS Viewer adalah penampil gambar dan penampil PDF bawaan. Pilihan bawaan yang sudah disimpan sebelumnya tetap dipertahankan. Untuk memilihnya, buka ARGVUS Control Center, pilih **Preferensi > Aplikasi Bawaan**, lalu pilih **ARGVUS Viewer** untuk **Penampil Gambar** dan **Penampil PDF**. Di luar ARGVUS, memasang paket tidak mengubah aplikasi bawaan.
 
 ## Pemecahan masalah
 

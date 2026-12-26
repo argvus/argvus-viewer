@@ -163,7 +163,7 @@ argvus-viewer [PATH]... [-f|--fullscreen] [-s|--slideshow] [-p|--page NUMBER]
 
 ## Ứng dụng mặc định
 
-ARGVUS Viewer không phải là ứng dụng mặc định sau khi cài đặt. Để dùng nó, hãy mở ARGVUS Control Center, vào **Tùy chọn > Ứng dụng mặc định**, rồi chọn **ARGVUS Viewer** cho **Trình xem ảnh** và **Trình xem PDF**. Ứng dụng này được liệt kê ở đó khi đã được cài đặt.
+Trên màn hình ARGVUS, ARGVUS Viewer là trình xem hình ảnh và trình xem PDF mặc định. Các ứng dụng mặc định đã lưu trước đó vẫn được giữ nguyên. Để chọn, hãy mở ARGVUS Control Center, vào **Tùy chọn > Ứng dụng mặc định**, rồi chọn **ARGVUS Viewer** cho **Trình xem ảnh** và **Trình xem PDF**. Ngoài ARGVUS, cài đặt gói không thay đổi ứng dụng mặc định.
 
 ## Khắc phục sự cố
 

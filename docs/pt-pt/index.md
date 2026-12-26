@@ -163,7 +163,7 @@ argvus-viewer [CAMINHO]... [-f|--fullscreen] [-s|--slideshow] [-p|--page NÚMERO
 
 ## Aplicação predefinida
 
-Depois da instalação, o ARGVUS Viewer não é a aplicação predefinida. Para o usar, abra o ARGVUS Control Center, vá a **Preferências > Aplicações Predefinidas** e escolha **ARGVUS Viewer** em **Visualizador de Imagens** e em **Visualizador de PDF**. Aparece nessa lista quando está instalado.
+No ambiente ARGVUS, o ARGVUS Viewer é o visualizador de imagens e de PDF predefinido. As aplicações predefinidas guardadas antes são mantidas. Para o selecionar, abra o ARGVUS Control Center, vá a **Preferências > Aplicações Predefinidas** e escolha **ARGVUS Viewer** em **Visualizador de Imagens** e em **Visualizador de PDF**. Fora do ARGVUS, instalar o pacote não altera as aplicações predefinidas.
 
 ## Resolução de problemas
 

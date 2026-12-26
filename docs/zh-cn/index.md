@@ -163,7 +163,7 @@ argvus-viewer [PATH]... [-f|--fullscreen] [-s|--slideshow] [-p|--page NUMBER]
 
 ## 默认应用程序
 
-安装后，ARGVUS 查看器不会自动成为默认应用程序。要使用它，请打开 ARGVUS Control Center，进入 **偏好设置 > 默认应用程序**，在 **图片浏览器** 和 **PDF阅读器** 中选择 **ARGVUS Viewer**。安装后它会显示在该列表中。
+在 ARGVUS 桌面中，ARGVUS Viewer 是默认的图片查看器和 PDF 查看器。之前保存的默认应用程序会被保留。要选择它，请打开 ARGVUS Control Center，进入 **偏好设置 > 默认应用程序**，在 **图片浏览器** 和 **PDF阅读器** 中选择 **ARGVUS Viewer**。在 ARGVUS 之外，安装该软件包不会更改默认应用程序。
 
 ## 故障排除
 

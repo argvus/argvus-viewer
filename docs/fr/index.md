@@ -163,7 +163,7 @@ argvus-viewer [CHEMIN]... [-f|--fullscreen] [-s|--slideshow] [-p|--page NUMÉRO]
 
 ## Application par défaut
 
-Après l’installation, ARGVUS Viewer n’est pas l’application par défaut. Pour l’utiliser, ouvrez ARGVUS Control Center, allez dans **Préférences > Applications par défaut**, et choisissez **ARGVUS Viewer** pour **Visionneuse d'images** et pour **Visionneuse PDF**. Il figure dans cette liste lorsqu’il est installé.
+Sur le bureau ARGVUS, ARGVUS Viewer est la visionneuse d’images et de PDF par défaut. Les applications par défaut enregistrées auparavant sont conservées. Pour le choisir, ouvrez ARGVUS Control Center, allez dans **Préférences > Applications par défaut** et choisissez **ARGVUS Viewer** pour **Visionneuse d'images** et pour **Visionneuse PDF**. Hors d’ARGVUS, l’installation du paquet ne modifie pas les applications par défaut.
 
 ## Dépannage
 

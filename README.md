@@ -50,7 +50,7 @@ Install the package on Arch Linux:
 make install     # builds the local package and installs it with pacman
 ```
 
-The package installs `/usr/bin/argvus-viewer`, the desktop entry `org.argvus.Viewer.desktop`, the AppStream metadata, the icons and the interface catalogs under `/usr/share/argvus/i18n/`. It does not change the default applications, and installing it never writes to your home directory.
+The package installs `/usr/bin/argvus-viewer`, the desktop entry `org.argvus.Viewer.desktop`, the AppStream metadata, the icons and the interface catalogs under `/usr/share/argvus/i18n/`. In the ARGVUS desktop it is the default image and PDF viewer; defaults saved before are kept. Outside ARGVUS, installing it does not change the default applications, and installing it never writes to your home directory.
 
 ## Usage
 

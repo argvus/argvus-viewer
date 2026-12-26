@@ -163,7 +163,7 @@ argvus-viewer [PATH]... [-f|--fullscreen] [-s|--slideshow] [-p|--page NUMBER]
 
 ## 既定のアプリケーション
 
-インストール後、ARGVUS ビューアーは既定のアプリケーションになりません。使うには、ARGVUS Control Center を開き、**設定 > デフォルトのアプリ** に移動して、**画像ビューア** と **PDFビューア** に **ARGVUS Viewer** を選びます。インストールされていれば、そこに表示されます。
+ARGVUS デスクトップでは、ARGVUS Viewer が既定の画像ビューアーおよび PDF ビューアーです。以前に保存された既定のアプリケーションは維持されます。選択するには、ARGVUS Control Center を開き、**設定 > デフォルトのアプリ** に移動して、**画像ビューア** と **PDFビューア** に **ARGVUS Viewer** を選びます。ARGVUS の外では、パッケージをインストールしても既定のアプリケーションは変わりません。
 
 ## トラブルシューティング
 

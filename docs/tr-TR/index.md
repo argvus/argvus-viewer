@@ -163,7 +163,7 @@ argvus-viewer [PATH]... [-f|--fullscreen] [-s|--slideshow] [-p|--page NUMBER]
 
 ## Varsayılan uygulama
 
-ARGVUS Viewer, kurulumdan sonra varsayılan uygulama olmaz. Kullanmak için ARGVUS Control Center'ı açın, **Tercihler > Varsayılan Uygulamalar** bölümüne gidin ve **Resim Görüntüleyici** ile **PDF Görüntüleyici** için **ARGVUS Viewer** seçin. Kuruluysa orada listelenir.
+ARGVUS masaüstünde ARGVUS Viewer, varsayılan resim görüntüleyici ve PDF görüntüleyicidir. Daha önce kaydedilmiş varsayılanlar korunur. Seçmek için ARGVUS Control Center'ı açın, **Tercihler > Varsayılan Uygulamalar** bölümüne gidin ve **Resim Görüntüleyici** ile **PDF Görüntüleyici** için **ARGVUS Viewer** seçin. ARGVUS dışında paketi kurmak varsayılan uygulamaları değiştirmez.
 
 ## Sorun giderme
 

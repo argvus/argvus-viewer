@@ -163,7 +163,7 @@ argvus-viewer [CAMINHO]... [-f|--fullscreen] [-s|--slideshow] [-p|--page NÚMERO
 
 ## Aplicativo padrão
 
-Depois da instalação, o ARGVUS Viewer não é o aplicativo padrão. Para usá-lo, abra o ARGVUS Control Center, vá em **Preferências > Aplicativos padrão** e escolha **ARGVUS Viewer** em **Visualizador de imagens** e em **Visualizador de PDF**. Ele aparece nessa lista quando está instalado.
+No desktop ARGVUS, o ARGVUS Viewer é o visualizador de imagens e de PDF padrão. Os aplicativos padrão salvos antes são mantidos. Para escolhê-lo, abra o ARGVUS Control Center, vá em **Preferências > Aplicativos padrão** e escolha **ARGVUS Viewer** em **Visualizador de imagens** e em **Visualizador de PDF**. Fora do ARGVUS, instalar o pacote não altera os aplicativos padrão.
 
 ## Solução de problemas
 

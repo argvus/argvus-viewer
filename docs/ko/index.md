@@ -163,7 +163,7 @@ argvus-viewer [PATH]... [-f|--fullscreen] [-s|--slideshow] [-p|--page NUMBER]
 
 ## 기본 응용 프로그램
 
-설치 후 ARGVUS 뷰어는 기본 응용 프로그램이 아닙니다. 사용하려면 ARGVUS Control Center를 열고 **환경설정 > 기본 앱**로 이동한 다음, **이미지 뷰어**와 **PDF 뷰어**에서 **ARGVUS Viewer**를 선택합니다. 설치되어 있으면 그곳에 표시됩니다.
+ARGVUS 데스크탑에서 ARGVUS 뷰어는 기본 이미지 뷰어이자 PDF 뷰어입니다. 이전에 저장한 기본 응용 프로그램은 유지됩니다. 선택하려면 ARGVUS Control Center를 열고 **환경설정 > 기본 앱**으로 이동한 다음, **이미지 뷰어**와 **PDF 뷰어**에서 **ARGVUS Viewer**를 선택합니다. ARGVUS 밖에서는 패키지를 설치해도 기본 응용 프로그램이 바뀌지 않습니다.
 
 ## 문제 해결
 

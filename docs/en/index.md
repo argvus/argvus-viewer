@@ -163,7 +163,7 @@ argvus-viewer [PATH]... [-f|--fullscreen] [-s|--slideshow] [-p|--page NUMBER]
 
 ## Default application
 
-ARGVUS Viewer is not the default application after installation. To use it, open ARGVUS Control Center, go to **Preferences > Default Apps**, and choose **ARGVUS Viewer** for **Image Viewer** and **PDF Viewer**. It is listed there when it is installed.
+In the ARGVUS desktop, ARGVUS Viewer is the default image and PDF viewer. Defaults saved before are kept. To select it, open ARGVUS Control Center, go to **Preferences > Default Apps**, and choose **ARGVUS Viewer** for **Image Viewer** and **PDF Viewer**. Outside ARGVUS, installing the package does not change the default applications.
 
 ## Troubleshooting
 

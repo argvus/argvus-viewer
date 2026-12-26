@@ -163,7 +163,7 @@ argvus-viewer [PATH]... [-f|--fullscreen] [-s|--slideshow] [-p|--page NUMBER]
 
 ## Standardanwendung
 
-ARGVUS Viewer ist nach der Installation nicht die Standardanwendung. Um ihn zu verwenden, öffnen Sie das ARGVUS-Kontrollzentrum, gehen zu **Präferenzen > Standard-Apps** und wählen für **Bildbetrachter** und **PDF-Viewer** jeweils **ARGVUS Viewer**. Er ist dort aufgelistet, wenn er installiert ist.
+Im ARGVUS-Desktop ist ARGVUS Viewer der Standard-Bildbetrachter und PDF-Viewer. Zuvor gespeicherte Standardanwendungen bleiben erhalten. Um ihn auszuwählen, öffnen Sie das ARGVUS-Kontrollzentrum, gehen Sie zu **Präferenzen > Standard-Apps** und wählen Sie für **Bildbetrachter** und **PDF-Viewer** jeweils **ARGVUS Viewer**. Außerhalb von ARGVUS ändert die Installation des Pakets die Standardanwendungen nicht.
 
 ## Fehlerbehebung
 
