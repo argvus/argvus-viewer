@@ -1,0 +1,26 @@
+[package]
+name = "argvus-viewer-gtk"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+description = "GTK 4 window of ARGVUS Viewer"
+repository.workspace = true
+
+[lib]
+name = "argvus_viewer_gtk"
+path = "src/lib.rs"
+
+[dependencies]
+argvus-theme.workspace = true
+argvus-theme-selector.workspace = true
+argvus-viewer-core.workspace = true
+async-channel.workspace = true
+gtk.workspace = true
+log.workspace = true
+poppler.workspace = true
+ratatui.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

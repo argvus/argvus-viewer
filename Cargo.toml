@@ -1,0 +1,39 @@
+[workspace]
+resolver = "2"
+members = ["crates/core", "crates/gtk", "crates/main"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+rust-version = "1.100.1"
+authors = ["ARGVUS"]
+repository = "https://github.com/argvus/argvus-viewer"
+description = "ARGVUS Viewer: images and PDF documents, one folder at a time"
+
+[workspace.dependencies]
+argvus-viewer-core = { version = "0.1.0", path = "crates/core" }
+argvus-viewer-gtk = { version = "0.1.0", path = "crates/gtk" }
+# Shared ARGVUS crates, read from the `argvus` workspace next to this repository.
+# They are the only entries that point outside this repository: when the crates
+# are published, each line changes to a `version = "…"` requirement.
+argvus-i18n = { package = "argvus-i18n-core", path = "../argvus/crates/argvus-i18n-core" }
+argvus-theme = { path = "../argvus/crates/argvus-theme" }
+argvus-theme-selector = { path = "../argvus/crates/argvus-theme-selector" }
+# Versions follow the `argvus` workspace, so the ecosystem builds one copy of each.
+async-channel = "2"
+clap = { version = "4.5", features = ["derive"] }
+clap_complete = "4.5"
+env_logger = "0.11.8"
+gtk = { package = "gtk4", version = "0.11.4", features = ["v4_12"] }
+log = "0.4.28"
+poppler = { package = "poppler-rs", version = "0.26" }
+ratatui = "0.30.2"
+serde = { version = "1.0", features = ["derive"] }
+tempfile = "3"
+toml = "0.8"
+
+[profile.release]
+lto = true
+strip = true
+codegen-units = 1

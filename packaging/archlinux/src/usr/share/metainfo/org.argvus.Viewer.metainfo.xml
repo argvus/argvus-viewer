@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.argvus.Viewer</id>
+  <name>ARGVUS Viewer</name>
+  <summary>View images and PDF documents</summary>
+  <summary xml:lang="ar">عرض الصور ومستندات PDF</summary>
+  <summary xml:lang="bn-BD">ছবি ও PDF নথি দেখুন</summary>
+  <summary xml:lang="de">Bilder und PDF-Dokumente ansehen</summary>
+  <summary xml:lang="es">Ver imágenes y documentos PDF</summary>
+  <summary xml:lang="fr">Voir des images et des documents PDF</summary>
+  <summary xml:lang="hi">छवियाँ और PDF दस्तावेज़ देखें</summary>
+  <summary xml:lang="id">Lihat gambar dan dokumen PDF</summary>
+  <summary xml:lang="it">Visualizza immagini e documenti PDF</summary>
+  <summary xml:lang="ja">画像と PDF 文書を表示します</summary>
+  <summary xml:lang="ko">이미지와 PDF 문서를 봅니다</summary>
+  <summary xml:lang="pt-BR">Veja imagens e documentos PDF</summary>
+  <summary xml:lang="pt">Veja imagens e documentos PDF</summary>
+  <summary xml:lang="ru">Просмотр изображений и документов PDF</summary>
+  <summary xml:lang="tr">Resimleri ve PDF belgelerini görüntüleyin</summary>
+  <summary xml:lang="ur">تصاویر اور PDF دستاویزات دیکھیں</summary>
+  <summary xml:lang="vi">Xem hình ảnh và tài liệu PDF</summary>
+  <summary xml:lang="zh-CN">查看图像和 PDF 文档</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <developer id="org.argvus">
+    <name>ARGVUS</name>
+  </developer>
+  <description>
+    <p>Opens images and PDF documents and goes through the other files of their folder, with zoom, rotation, thumbnails, search, slideshow, full screen and printing.</p>
+    <p>Everything works from the keyboard and with the mouse.</p>
+  </description>
+  <launchable type="desktop-id">org.argvus.Viewer.desktop</launchable>
+  <url type="homepage">https://github.com/argvus/argvus-viewer</url>
+  <provides>
+    <binary>argvus-viewer</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-26"/>
+  </releases>
+</component>
