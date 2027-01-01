@@ -3,7 +3,7 @@ resolver = "2"
 members = ["crates/core", "crates/gtk", "crates/main"]
 
 [workspace.package]
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 license = "GPL-3.0-only"
 rust-version = "1.100.1"
@@ -12,8 +12,8 @@ repository = "https://github.com/argvus/argvus-viewer"
 description = "ARGVUS Viewer: images and PDF documents, one folder at a time"
 
 [workspace.dependencies]
-argvus-viewer-core = { version = "0.1.0", path = "crates/core" }
-argvus-viewer-gtk = { version = "0.1.0", path = "crates/gtk" }
+argvus-viewer-core = { version = "0.1.1", path = "crates/core" }
+argvus-viewer-gtk = { version = "0.1.1", path = "crates/gtk" }
 # Shared ARGVUS crates, read from the `argvus` workspace next to this repository.
 # They are the only entries that point outside this repository: when the crates
 # are published, each line changes to a `version = "…"` requirement.

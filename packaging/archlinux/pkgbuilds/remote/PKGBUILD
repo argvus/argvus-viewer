@@ -1,6 +1,6 @@
 # Maintainer: William C. Canin
 pkgname=argvus-viewer
-pkgver=0.1.0
+pkgver=0.1.1
 pkgrel=1
 pkgdesc="ARGVUS Viewer: images and PDF documents, one folder at a time"
 arch=('x86_64')
@@ -27,7 +27,7 @@ makedepends=('cargo' 'gtk4-layer-shell' 'pkgconf')
 options=('!debug')
 # The shared crates come from a fixed argvus commit, so a rebuild of the same
 # release reads the same sources. Update it together with Cargo.lock.
-_argvus_commit=31b2bced474909bca58ab6f312d24217c946c6dc
+_argvus_commit=f48c3e7918d7987b28461f5c1980a9b4f03bc631
 source=(
   "${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
   "argvus-${_argvus_commit}.tar.gz::https://github.com/argvus/argvus/archive/${_argvus_commit}.tar.gz"
